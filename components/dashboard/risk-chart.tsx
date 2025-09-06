@@ -63,7 +63,7 @@ export function RiskChart({
                   outerRadius={110}
                   paddingAngle={5}
                   dataKey="count"
-                  nameKey="label"
+                  nameKey="level"
                 >
                   {chartData.map((entry, index) => (
                     <Cell
@@ -79,7 +79,7 @@ export function RiskChart({
                   }}
                   formatter={(value, entry) => (
                     <span className="text-sm capitalize">
-                      {entry.payload?.label || value}
+                      {entry.payload?.level || value}
                     </span>
                   )}
                 />
